@@ -1,0 +1,5 @@
+transformers
+google-genai
+pandas
+torch
+sentencepiece
